@@ -1,0 +1,9 @@
+{
+  "title": "Local Seed Exchange — Une application simple pour faciliter l'échange de graines e",
+  "description": "Une application simple pour faciliter l'échange de graines et de jeunes plants entre jardiniers locaux. L'objectif est de créer une communauté de part…",
+  "keywords": ["Local Seed Exchange"],
+  "canonicalUrl": "http://localhost:3000",
+  "ogTitle": "Local Seed Exchange",
+  "ogDescription": "Une application simple pour faciliter l'échange de graines et de jeunes plants entre jardiniers locaux. L'objectif est de créer une communauté de part…",
+  "ogImage": "/generated/og-image.png"
+}

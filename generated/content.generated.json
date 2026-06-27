@@ -1,0 +1,58 @@
+{
+  "appName": "Local Seed Exchange",
+  "tagline": "Une application simple pour faciliter l'échange de graines et de jeunes plants entre jardiniers locaux. L'objectif est de créer une communauté de partage et de favoriser la biodiversité. La monétisation est basée sur un abonnement premium pour accéder à des fonctionnalités avancées et un catalogue de graines rares.",
+  "heroBadge": "Nouveau · Disponible maintenant",
+  "heroTitle": "Local Seed Exchange",
+  "heroHighlightedWords": [],
+  "heroSubtitle": "Une application simple pour faciliter l'échange de graines et de jeunes plants entre jardiniers locaux. L'objectif est de créer une communauté de partage et de favoriser la biodiversité. La monétisation est basée sur un abonnement premium pour accéder à des fonctionnalités avancées et un catalogue de graines rares.",
+  "primaryCTA": "Commencer",
+  "secondaryCTA": "En savoir plus",
+  "stats": [
+    { "value": "1200+", "label": "utilisateurs actifs" },
+    { "value": "4.9★", "label": "note moyenne" },
+    { "value": "99%", "label": "satisfaction" }
+  ],
+  "featuresTitle": "Tout ce qu'il vous faut, au même endroit",
+  "featuresSubtitle": "Une solution conçue pour vous faire gagner du temps.",
+  "features": [
+    { "title": "Rapide à mettre en place", "description": "Démarrez en quelques minutes, sans configuration complexe.", "icon": "zap" },
+    { "title": "Fiable au quotidien", "description": "Une base solide pensée pour durer et évoluer avec vous.", "icon": "shield" },
+    { "title": "Pensé pour vous", "description": "Une expérience claire, centrée sur l'essentiel.", "icon": "sparkles" },
+    { "title": "Suivi en temps réel", "description": "Gardez une visibilité claire sur vos résultats.", "icon": "chart" }
+  ],
+  "problemTitle": "Vous perdez du temps avec des outils inadaptés",
+  "problemText": "Des heures perdues chaque semaine sur des tâches répétitives.",
+  "solutionTitle": "Local Seed Exchange fait le travail pour vous",
+  "solutionText": "Une solution dédiée, prête en quelques minutes, qui automatise l'essentiel et vous laisse vous concentrer sur votre métier.",
+  "pricingTitle": "Une tarification simple et transparente",
+  "pricingSubtitle": "Commencez maintenant, sans engagement.",
+  "pricingPlans": [
+    {
+      "name": "Starter",
+      "price": "29€ / mois",
+      "period": "",
+      "description": "Pour démarrer rapidement.",
+      "features": ["Installation instantanée", "Fonctionnalités essentielles", "Support par e-mail"],
+      "cta": "Commencer"
+    },
+    {
+      "name": "Pro",
+      "price": "99 €",
+      "period": "/mois",
+      "description": "Pour aller plus loin.",
+      "features": ["Tout le plan Starter", "Fonctionnalités avancées", "Support prioritaire"],
+      "cta": "Commencer maintenant",
+      "highlighted": true
+    }
+  ],
+  "faqTitle": "Questions fréquentes",
+  "faq": [
+    { "question": "Comment démarrer ?", "answer": "Créez votre compte et suivez les étapes guidées. Aucune compétence technique requise." },
+    { "question": "Puis-je annuler à tout moment ?", "answer": "Oui, sans engagement. Vous gardez le contrôle total de votre abonnement." },
+    { "question": "Mes données sont-elles en sécurité ?", "answer": "Vos données sont protégées et ne sont jamais partagées avec des tiers." }
+  ],
+  "finalCtaTitle": "Prêt à commencer ?",
+  "finalCtaText": "Rejoignez les professionnels qui utilisent déjà Local Seed Exchange.",
+  "finalCtaButton": "Commencer maintenant",
+  "footerText": "© Local Seed Exchange. Tous droits réservés."
+}

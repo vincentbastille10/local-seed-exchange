@@ -1,0 +1,10 @@
+{
+  "dashboardImage": "/generated/dashboard-preview.png",
+  "heroImage": "/generated/hero.jpg",
+  "imagePrompts": {
+    "dashboardImagePrompt": "Clean modern SaaS dashboard UI for Local Seed Exchange, dark theme, charts, status indicators, violet blue accents",
+    "heroImagePrompt": "Premium dark SaaS hero illustration for Local Seed Exchange, deep navy background, violet and blue gradient, modern professional B2B software interface",
+    "ogImagePrompt": "Premium SaaS landing page visual, dark navy background, violet blue gradient, Local Seed Exchange"
+  },
+  "ogImage": "/generated/og-image.png"
+}
